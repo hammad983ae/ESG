@@ -13,11 +13,6 @@ dist-ssr
 *.local
 
 # Environment variables and secrets
-.env
-.env.local
-.env.development
-.env.staging
-.env.production
 .env.*.local
 *.env
 
@@ -31,7 +26,6 @@ secrets.json
 credentials.json
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -44,5 +38,8 @@ credentials.json
 # Supabase
 .supabase
 
-.env
 .env.example
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
